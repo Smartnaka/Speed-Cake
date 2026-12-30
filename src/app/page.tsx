@@ -48,7 +48,7 @@ export default async function Home() {
       </section>}
 
       {categories.length > 0 && <section className="occasion-section">
-        <div className="occasion-heading"><p className="occasion-kicker">Find your kind of cake</p><h2>What are we<br/><em>celebrating?</em></h2><p>There is always a reason to make someone's day.</p></div>
+        <div className="occasion-heading"><p className="occasion-kicker">Find your kind of cake</p><h2>What are we<br/><em>celebrating?</em></h2><p>There is always a reason to make someone&apos;s day.</p></div>
         <div className="occasion-list">{categories.map(category => <Link key={category} href={`/cakes?category=${encodeURIComponent(category)}`}><span>{category}</span><ArrowUpRight size={18}/></Link>)}</div>
       </section>}
 
