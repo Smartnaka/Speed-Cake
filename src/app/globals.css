@@ -211,3 +211,11 @@ main.container form button[type=submit],main.container form button:not([aria-lab
 main.container [role=alert]{border-radius:8px}
 main.container [role=status]{border-radius:8px}
 @media(max-width:560px){.admin-login-card{padding:30px 22px}.admin-login-back{top:12px;left:16px}.admin-login-card h1{font-size:32px}}
+
+/* Remove legacy template eyebrow styling across remaining account and order views. */
+.eyebrow{font-size:13px!important;letter-spacing:0!important;text-transform:none!important;font-weight:700;color:var(--accent)!important}
+.serif,.font-serif{font-family:var(--font-display),Georgia,serif!important}
+main.container .font-black,main.container .font-extrabold{font-weight:700}
+main.container .uppercase{ text-transform:none; letter-spacing:normal }
+main.container .tracking-wider,main.container .tracking-tight{letter-spacing:normal}
+main.container .animate-in{animation:none}
