@@ -139,3 +139,26 @@ img { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+.store-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--line); }
+.store-header-inner { width: min(1320px, calc(100% - 48px)); min-height: 76px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.store-wordmark { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-display), Georgia, serif; font-size: 23px; font-weight: 600; white-space: nowrap; }
+.wordmark-mark { width: 38px; height: 38px; display: grid; place-items: center; background: var(--accent); color: #fff; border-radius: 50% 50% 50% 8px; font-family: var(--font-display), Georgia, serif; font-size: 20px; }
+.store-nav { display: flex; align-items: center; gap: 30px; }
+.store-nav a, .header-signin { min-height: 44px; display: inline-flex; align-items: center; color: var(--text-muted); font-size: 14px; font-weight: 600; }
+.store-nav a[aria-current="page"] { color: var(--accent); }
+.store-actions { display: flex; align-items: center; gap: 18px; }
+.header-account { min-width: 44px; min-height: 44px; display: grid; place-items: center; }
+.header-cart { position: relative; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; }
+.header-cart b { min-width: 20px; height: 20px; display: grid; place-items: center; padding: 0 5px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 11px; }
+.header-menu-button { display: none; width: 44px; height: 44px; place-items: center; background: transparent; border: 1px solid var(--line); border-radius: var(--radius-sm); color: var(--text); }
+.mobile-store-nav { display: grid; padding: 12px 20px 24px; background: var(--bg); border-top: 1px solid var(--line); }
+.mobile-store-nav a { min-height: 48px; display: flex; align-items: center; border-bottom: 1px solid var(--line); font-size: 15px; }
+.mobile-store-nav a[aria-current="page"] { color: var(--accent); font-weight: 700; }
+@media (max-width: 760px) {
+ .store-header-inner { width: calc(100% - 32px); min-height: 66px; gap: 12px; }
+ .store-wordmark { font-size: 20px; }
+ .store-nav, .header-signin, .header-account { display: none; }
+ .header-menu-button { display: grid; }
+ .store-actions { gap: 14px; }
+}
