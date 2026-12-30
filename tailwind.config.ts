@@ -46,28 +46,9 @@ export default {
         },
       },
       fontFamily: {
-        serif: [
-          'Playfair Display',
-          'Georgia',
-          'Didot',
-          'Bodoni MT',
-          'serif',
-        ],
-        sans: [
-          '-apple-system',
-          'BlinkMacSystemFont',
-          'Inter',
-          'Segoe UI',
-          'Roboto',
-          'Helvetica Neue',
-          'sans-serif',
-        ],
-        handwriting: [
-          'Caveat',
-          'Dancing Script',
-          'Brush Script MT',
-          'cursive',
-        ],
+        serif: ['Lora', 'Georgia', 'serif'],
+        sans: ['Source Sans 3', 'Arial', 'sans-serif'],
+        handwriting: ['Georgia', 'serif'],
       },
       boxShadow: {
         'subtle': '0 2px 10px -2px rgba(230, 0, 103, 0.05), 0 1px 3px -1px rgba(42, 30, 36, 0.04)',
