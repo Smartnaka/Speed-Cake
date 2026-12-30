@@ -1,11 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { Lora, Source_Sans_3 } from 'next/font/google'
 import './globals.css'
 import { StoreHeader } from '@/components/store-header'
-
-const display = Lora({ subsets: ['latin'], variable: '--font-display', display: 'swap', weight: ['400', '500', '600'] })
-const body = Source_Sans_3({ subsets: ['latin'], variable: '--font-body', display: 'swap', weight: ['400', '500', '600', '700'] })
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
@@ -18,7 +14,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className={`${display.variable} ${body.variable} min-h-screen flex flex-col`}>
+      <body className="min-h-screen flex flex-col">
         <div className="bg-[#2D2421] text-white text-center px-4 py-2 text-xs sm:text-sm">Cakes made for the moments that matter.</div>
         <StoreHeader />
         <div className="flex-1">{children}</div>
