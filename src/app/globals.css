@@ -273,3 +273,26 @@ main.container .animate-in{animation:none}
  .occasion-list{column-gap:16px}
  .occasion-list a{font-size:14px;min-height:58px}
 }
+
+
+/* Checkout: calm, editorial order flow with clear form hierarchy. */
+.checkout-page{width:min(1264px,calc(100% - 48px));margin-inline:auto;color:#2D2421}
+.checkout-page>div:first-child h1{font:500 clamp(38px,5vw,60px)/1.05 var(--font-display),Georgia,serif!important;letter-spacing:-.04em}
+.checkout-page .eyebrow{color:#8B4B4D!important;font-size:12px!important;font-weight:700!important}
+.checkout-page form>div:not(.pt-2),.checkout-page aside>div{border:1px solid #E7DCD5!important;border-radius:14px!important;box-shadow:none!important}
+.checkout-page form>div:not(.pt-2){padding:clamp(20px,3vw,32px)!important}
+.checkout-page form h2,.checkout-page aside h2{font:500 25px/1.2 var(--font-display),Georgia,serif!important;color:#2D2421!important}
+.checkout-page form p{line-height:1.55}
+.checkout-page form label{display:block;color:#40332E!important;font-size:13px!important;font-weight:600!important;letter-spacing:0!important;text-transform:none!important}
+.checkout-page form input,.checkout-page form select,.checkout-page form textarea{background:#FFFCF8!important;border:1px solid #D9C9C1!important;border-radius:8px!important;color:#2D2421!important;box-shadow:none!important;outline-offset:2px}
+.checkout-page form input:focus,.checkout-page form select:focus,.checkout-page form textarea:focus{border-color:#A6535B!important;outline:2px solid #A6535B40!important}
+.checkout-page form button[type=button]{border-radius:10px}
+.checkout-page form button[type=button][class*="border-[#A6535B]"]{background:#F7E9E7}
+.checkout-page form button[type=submit]{min-height:56px;border-radius:999px!important;background:#A6535B!important;font-size:14px!important;letter-spacing:0!important;text-transform:none!important}
+.checkout-page form button[type=submit]:hover{background:#803D45!important}
+.checkout-page aside{color:#40332E}
+.checkout-page aside>div{padding:24px!important}
+.checkout-page aside h2{padding-bottom:16px;border-color:#E7DCD5!important}
+.checkout-page [role=alert]{background:#F7E9E7!important;color:#803D45!important;border-color:#E7C9C3!important}
+.checkout-page .text-\\[\\#A6535B\\]{color:#A6535B}
+@media(max-width:700px){.checkout-page{width:calc(100% - 32px);padding-top:34px!important}.checkout-page form>div:not(.pt-2){padding:20px!important}.checkout-page aside{position:static!important}}
