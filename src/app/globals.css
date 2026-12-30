@@ -219,3 +219,57 @@ main.container .font-black,main.container .font-extrabold{font-weight:700}
 main.container .uppercase{ text-transform:none; letter-spacing:normal }
 main.container .tracking-wider,main.container .tracking-tight{letter-spacing:normal}
 main.container .animate-in{animation:none}
+
+
+/* Cake shop storefront direction: warm cream, cocoa and muted berry. */
+.bakery-home{background:#FFFCF8}
+.home-hero{padding-top:54px;padding-bottom:58px;gap:clamp(38px,6vw,92px)}
+.home-hero-copy{padding-block:12px}
+.hero-note{color:#8B4B4D;font-size:12px;letter-spacing:.08em;font-weight:700}
+.home-hero h1{font-size:clamp(54px,6.5vw,88px);color:#2D2421}
+.home-hero h1 em{color:#A6535B}
+.home-hero-visual img,.hero-image-placeholder{border-radius:10px 150px 10px 10px;background:#F2DEDA}
+.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.button-primary{background:#A6535B;border-radius:999px;padding-inline:25px}
+.button-primary:hover{background:#803D45}
+.button-secondary{min-height:50px;display:inline-flex;align-items:center;justify-content:center;padding:0 20px;border:1px solid #D9C9C1;border-radius:999px;color:#40332E;font-size:14px;font-weight:700}
+.hero-footnote{max-width:none}
+.service-promises{width:min(1264px,calc(100% - 48px));margin:0 auto 20px;padding:22px 26px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;background:#F7E9E7;border-radius:14px}
+.service-promises>div{display:flex;align-items:center;gap:12px;color:#A6535B}
+.service-promises span{display:grid;gap:2px;color:#2D2421}
+.service-promises strong{font-size:13px}
+.service-promises small{font-size:12px;color:#75665F}
+.collection-section{background:#FFFCF8;padding-top:64px;padding-bottom:74px}
+.section-heading h2{font-size:clamp(34px,3.5vw,48px);text-transform:none}
+.product-card-image{border-radius:12px;aspect-ratio:1/1.05;background:#F2DEDA}
+.product-card-title{font-family:var(--font-body),Arial,sans-serif;font-size:17px;font-weight:600;letter-spacing:-.01em}
+.product-card-order{color:#8B4B4D}
+.trending-section{padding:58px clamp(24px,6vw,88px) 84px;background:#F7F0EB}
+.trending-grid{width:min(1264px,100%);margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.trending-grid .product-card-image{aspect-ratio:1/1}
+.occasion-section{width:min(1264px,calc(100% - 48px));margin:0 auto;padding:86px 0;display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+.occasion-heading h2{margin:0;font:500 clamp(38px,4.5vw,60px)/1.02 var(--font-display),Georgia,serif;letter-spacing:-.04em}
+.occasion-heading h2 em{color:#A6535B}
+.occasion-heading p{max-width:280px;color:#75665F;margin-top:18px}
+.occasion-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.occasion-list a{min-height:66px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #E7DCD5;font-size:16px;font-weight:600}
+.occasion-list a svg{color:#A6535B}
+.closing-note{background:#2D2421}
+.store-header{background:rgba(255,252,248,.97);border-color:#E7DCD5}
+.store-wordmark{font-size:21px}
+.wordmark-mark{background:#A6535B;border-radius:8px 50% 50% 50%}
+@media(max-width:960px){.trending-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.occasion-section{gap:36px}}
+@media(max-width:640px){
+ .home-hero{padding:34px 18px 40px;gap:24px}
+ .home-hero h1{font-size:clamp(54px,15vw,76px)}
+ .home-hero-visual img,.hero-image-placeholder{height:390px;border-radius:8px 110px 8px 8px}
+ .service-promises{width:calc(100% - 32px);grid-template-columns:repeat(2,minmax(0,1fr));padding:18px 14px;gap:18px 12px}
+ .service-promises>div{gap:8px}
+ .service-promises strong{font-size:12px}
+ .service-promises small{font-size:11px}
+ .trending-section{padding:48px 16px 62px}
+ .trending-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}
+ .occasion-section{width:calc(100% - 32px);padding:64px 0;grid-template-columns:1fr;gap:24px}
+ .occasion-list{column-gap:16px}
+ .occasion-list a{font-size:14px;min-height:58px}
+}
