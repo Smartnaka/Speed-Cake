@@ -45,9 +45,9 @@ export function StoreHeader() {
   return (
     <header className="store-header">
       <div className="store-header-inner">
-        <Link href="/" className="store-wordmark" aria-label="Instant Cakes Delivery home">
+        <Link href="/" className="store-wordmark" aria-label="Instant Cake Ventures home">
           <span className="wordmark-mark" aria-hidden="true">ic.</span>
-          <span>Instant Cakes</span>
+          <span>Instant Cake Ventures</span>
         </Link>
         <nav className="store-nav" aria-label="Main navigation">
           {nav.map(item => <Link key={item.href} href={item.href} aria-current={pathname === item.href ? 'page' : undefined}>{item.label}</Link>)}
