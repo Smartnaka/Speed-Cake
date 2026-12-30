@@ -14,13 +14,13 @@ export function AdminShell({adminUser,onLogout,children}:{adminUser:AdminUser;on
  const navigation=<nav className="admin-navigation" aria-label="Admin navigation">{items.map(item=>{const Icon=item.icon;const active=item.href==='/admin'?pathname==='/admin':pathname.startsWith(item.href);return <Link key={item.href} href={item.href} aria-current={active?'page':undefined} onClick={()=>setMobileOpen(false)}><Icon size={18}/><span>{item.label}</span></Link>})}</nav>
  return <div className="admin-app">
   <aside className="admin-sidebar">
-   <Link href="/admin" className="admin-brand"><span className="admin-brand-mark">ic.</span><span>Instant Cakes<small>Store operations</small></span></Link>
+   <Link href="/admin" className="admin-brand"><span className="admin-brand-mark">ic.</span><span>Instant Cake Ventures<small>Store operations</small></span></Link>
    <p className="admin-nav-caption">Workspace</p>
    {navigation}
    <div className="admin-sidebar-bottom"><div className="admin-user"><span>{(adminUser.email||'A').slice(0,1).toUpperCase()}</span><div><b>Administrator</b><small>{adminUser.email}</small></div></div><button type="button" onClick={()=>void logout()} disabled={loggingOut}><LogOut size={17}/>{loggingOut?'Signing out…':'Sign out'}</button><Link href="/" target="_blank"><ExternalLink size={16}/>View storefront</Link></div>
   </aside>
   <div className="admin-main">
-   <header className="admin-topbar"><button type="button" className="admin-mobile-toggle" aria-label={mobileOpen?'Close menu':'Open menu'} aria-expanded={mobileOpen} onClick={()=>setMobileOpen(v=>!v)}>{mobileOpen?<X size={20}/>:<Menu size={20}/>}</button><span>Instant Cakes / {items.find(i=>i.href==='/admin'?pathname==='/admin':pathname.startsWith(i.href))?.label||'Operations'}</span><Link href="/" target="_blank">View storefront <ExternalLink size={14}/></Link></header>
+   <header className="admin-topbar"><button type="button" className="admin-mobile-toggle" aria-label={mobileOpen?'Close menu':'Open menu'} aria-expanded={mobileOpen} onClick={()=>setMobileOpen(v=>!v)}>{mobileOpen?<X size={20}/>:<Menu size={20}/>}</button><span>Instant Cake Ventures / {items.find(i=>i.href==='/admin'?pathname==='/admin':pathname.startsWith(i.href))?.label||'Operations'}</span><Link href="/" target="_blank">View storefront <ExternalLink size={14}/></Link></header>
    {mobileOpen&&<div className="admin-mobile-panel">{navigation}<button type="button" onClick={()=>void logout()} disabled={loggingOut}><LogOut size={16}/>Sign out</button></div>}
    <main className="admin-content">{children}</main>
   </div>
