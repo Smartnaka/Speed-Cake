@@ -9,9 +9,9 @@ const body = Source_Sans_3({ subsets: ['latin'], variable: '--font-body', displa
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
-  title: { default: 'Instant Cakes Delivery | Cakes for the moments that matter', template: '%s | Instant Cakes Delivery' },
-  description: 'Order cakes for birthdays, celebrations and everyday milestones from Instant Cakes Delivery.',
-  openGraph: { type: 'website', siteName: 'Instant Cakes Delivery', title: 'Instant Cakes Delivery', description: 'Cakes for the moments that matter.' },
+  title: { default: 'Instant Cake Ventures | Cakes for the moments that matter', template: '%s | Instant Cake Ventures' },
+  description: 'Order cakes for birthdays, celebrations and everyday milestones from Instant Cake Ventures.',
+  openGraph: { type: 'website', siteName: 'Instant Cake Ventures', title: 'Instant Cake Ventures', description: 'Cakes for the moments that matter.' },
   themeColor: '#ffffff',
 }
 
@@ -25,7 +25,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="bg-[#17232b] text-white mt-0">
           <div className="container py-12 grid gap-10 md:grid-cols-3">
             <div>
-              <Link href="/" className="font-semibold text-xl">Instant Cakes Delivery</Link>
+              <Link href="/" className="font-semibold text-xl">Instant Cake Ventures</Link>
               <p className="mt-3 max-w-sm text-sm text-[#d7e0e5]">A cake for the people, milestones and moments worth celebrating.</p>
             </div>
             <div>
@@ -37,7 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <div className="grid gap-2 text-sm text-[#d7e0e5]"><Link href="/track">Track an order</Link><Link href="/account/orders">Order history</Link></div>
             </div>
           </div>
-          <div className="container pb-7 text-xs text-[#d7e0e5]">© {new Date().getFullYear()} Instant Cakes Delivery</div>
+          <div className="container pb-7 text-xs text-[#d7e0e5]">© {new Date().getFullYear()} Instant Cake Ventures</div>
         </footer>
       </body>
     </html>
