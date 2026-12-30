@@ -3,6 +3,8 @@
 @tailwind utilities;
 
 :root {
+  --font-display: Georgia, 'Times New Roman', serif;
+  --font-body: Arial, Helvetica, sans-serif;
   --bg: #FFFCF8;
   --surface: #F7F0EB;
   --surface-raised: #FBF7F3;
